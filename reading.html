@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leitura - Estudos Bíblicos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="reading-page">
+    <div class="page-wrapper">
+        <nav class="reading-nav">
+            <a href="index.html" class="nav-back">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                Voltar
+            </a>
+            <button class="btn-read-toggle" id="readToggle">
+                <svg class="icon-unread" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" />
+                </svg>
+                <svg class="icon-read" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path
+                        d="M10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18Z"
+                        fill="currentColor" />
+                    <path d="M6 10L9 13L14 8" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                <span class="toggle-text">Marcar como lido</span>
+            </button>
+        </nav>
+
+        <article class="reading-content">
+            <div class="chapter-banner" id="chapterBanner">
+                <!-- Banner image will be loaded here -->
+            </div>
+
+            <header class="chapter-header">
+                <h1 class="chapter-title" id="chapterTitle">Carregando...</h1>
+            </header>
+
+            <section class="reading-section">
+                <h2 class="section-title">Leitura</h2>
+                <div class="verses-container" id="versesContainer">
+                    <!-- Verses will be loaded here -->
+                </div>
+            </section>
+
+            <section class="reflection-section">
+                <h2 class="section-title">Reflexão</h2>
+                <div class="reflection-container" id="reflectionContainer">
+                    <!-- Reflection points will be loaded here -->
+                </div>
+            </section>
+
+            <section class="meta-section">
+                <h2 class="section-title">Informações</h2>
+
+                <div class="sources-box">
+                    <span class="meta-label">Fontes:</span>
+                    <ul class="sources-list" id="sourcesList">
+                        <!-- Lista de fontes será carregada aqui -->
+                    </ul>
+                </div>
+
+                <div class="author-box">
+                    <span class="meta-label">Autor:</span>
+                    <address class="author-name" id="authorName">
+                        <!-- Nome do autor será carregado aqui -->
+                    </address>
+                </div>
+
+            </section>
+        </article>
+    </div>
+
+    <script type="module" src="js/reading.js"></script>
+</body>
+
+</html>
